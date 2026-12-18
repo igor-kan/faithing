@@ -1,0 +1,135 @@
+---
+title: "The Book of Ecclesiastes"
+subtitle: "Faith as an active, ongoing process"
+description: "The Book of Ecclesiastes, known in Hebrew as Qoheleth (”The Assembler” or “Teacher”), stands as the most radical and philosophically jarring entry in the biblical canon."
+author: "Igor Kan"
+date: "2026-01-31"
+categories: ["Faithing"]
+format:
+  html:
+    toc: true
+    toc-depth: 3
+---
+
+::: {.callout-note}
+## Originally published on Substack
+This is the Quarto edition of ["The Book of Ecclesiastes"](https://faithing.substack.com/p/the-book-of-ecclesiastes), first published 2026-01-31 on [Faithing](https://faithing.substack.com). It preserves the original essay and adds expanded material—code, equations, tables, and worked examples—that did not fit the newsletter format.
+:::
+
+
+The Book of Ecclesiastes, known in Hebrew as *Qoheleth* (”The Assembler” or “Teacher”), stands as the most radical and philosophically jarring entry in the biblical canon. Unlike the legalistic frameworks of the Torah or the fiery oracles of the Prophets, Ecclesiastes is a work of profound existential inquiry. It operates as a skeptical internal critique of the wisdom tradition itself, challenging the notion that virtue leads to prosperity and that human effort can yield lasting significance.
+
+## The Philosophy of Hebel and Existential Realism
+
+The central thesis of the book is anchored in the recurring word *hebel*, famously translated as “vanity,” but more accurately rendered as “vapor,” “breath,” or “absurdity.” In Ecclesiastes 1:2, the author declares, “Vanity of vanities... all is vanity” (NRSV). This metaphor suggests not that life is worthless, but that it is fleeting and unsubstantial—like a mist that one can see but cannot grasp. This perspective aligns closely with modern existentialism, particularly the thought of Albert Camus and his concept of the Absurd. Like Camus’s Sisyphus, Qoheleth observes the cyclical nature of time and the “striving after wind” (Ecclesiastes 1:14), concluding that because death is the “same fate” for both the wise and the fool (Ecclesiastes 2:14), human logic cannot fully decode the divine plan.
+
+## Literary Echoes and the Dialogue with Pessimism
+
+Ecclesiastes shares a significant intertextual relationship with ancient Near Eastern “pessimistic” literature, most notably the Egyptian *Song of the Harper* and the Babylonian *Theodicy*. These texts, like Ecclesiastes, grapple with the silence of the divine and the unfairness of life. However, Qoheleth introduces a unique “carpe diem” theology within this framework. In Ecclesiastes 9:7–9, the text encourages the reader to “eat your bread with enjoyment and drink your wine with a merry heart,” suggesting that in a world devoid of permanent meaning, the small, sensory pleasures of daily life—food, drink, and companionship—are the only tangible gifts from God. This sentiment heavily influenced the poetry of the Rubáiyát of Omar Khayyám and the somber reflections in the works of Leo Tolstoy, who found in Ecclesiastes a mirror for his own mid-life spiritual crisis.
+
+## Artistic Interpretations of Time and Decay
+
+The visual and musical arts have long been haunted by the rhythmic, haunting cadence of Ecclesiastes 3:1–8, which outlines a “time for everything.” This passage serves as the foundational text for the *Vanitas* movement in 17th-century Dutch painting. In these works, artists like Pieter Claesz and Maria van Oosterwyck placed skulls, rotting fruit, and extinguished candles alongside luxury items to illustrate the book’s warning that “there is no remembrance of people of old” (Ecclesiastes 1:11). In the 20th century, this passage gained renewed cultural currency through Pete Seeger’s song “Turn! Turn! Turn!”, which transformed Qoheleth’s detached observations into a folk anthem for peace and social change, demonstrating the text’s inherent adaptability across disparate eras.
+
+## Socio-Economic Critique and the Burden of Toil
+
+From a sociological lens, Ecclesiastes provides a scathing critique of the “achievement society.” The author, likely writing in the late Persian or early Hellenistic period, observes the futility of wealth accumulation and the “envy of one’s neighbor” (Ecclesiastes 4:4). He notes that the increase of goods only increases those who consume them, leaving the owner with nothing but “the sight of his eyes” (Ecclesiastes 5:11). This critique resonates with contemporary Marxist and post-capitalist theories regarding “alienated labor.” Qoheleth identifies that when work is decoupled from immediate meaning and becomes an end in itself, it turns into “a sorry business” that God has given to humans to be busy with (Ecclesiastes 1:13).
+
+## Psychological Resilience and the “Middle Way”
+
+Psychologically, Ecclesiastes functions as a manual for cognitive reframing. Rather than advocating for despair, it promotes a radical acceptance of limitation. By deconstructing the ego’s desire for legacy and control, the text allows for a state of “un-anxious” presence. This has led many scholars to compare Qoheleth’s wisdom to Buddhist philosophy, specifically the doctrine of *Anicca* (impermanence). The “Teacher” suggests that the search for ultimate answers is a “weariness of the flesh” (Ecclesiastes 12:12), and that mental health is found not in solving the mystery of existence, but in fearing God and keeping the commandments as a grounded way of being in an ungrounded world.
+
+## References and Selected Bibliography
+
+- **Barton, George A.** *A Critical and Exegetical Commentary on the Book of Ecclesiastes*. T&T Clark, 1908.
+
+- **Camus, Albert.** *The Myth of Sisyphus and Other Essays*. Translated by Justin O’Brien, Vintage, 1991.
+
+- **Enns, Peter.** *Ecclesiastes (Two Horizons Old Testament Commentary)*. Eerdmans, 2011.
+
+- **Gordis, Robert.** *Koheleth: The Man and His World*. Schocken Books, 1968.
+
+- **Krüger, Thomas.** *Qoheleth: A Commentary*. Translated by O.C. Dean Jr., Fortress Press, 2004.
+
+- **Seow, C.L.** *Ecclesiastes: A New Translation with Introduction and Commentary (Anchor Bible)*. Doubleday, 1997.
+
+- **The Holy Bible.** *New Revised Standard Version (NRSV)*. Oxford University Press, 1989.
+
+::: {.callout-tip}
+## Expanded in this Quarto edition
+This companion adds a glossary of key Hebrew terms, a structural outline, an
+intertext comparison table, a reading plan, and discussion questions.
+:::
+
+## Key terms
+
+| Hebrew term | Transliteration | Literal sense | Role in the book |
+|---|---|---|---|
+| הֶבֶל | *hebel* | vapor, breath, mist | The central motif: fleeting and ungraspable |
+| עָמָל | *amal* | toil, labor, trouble | The burden of effort "under the sun" |
+| רוּחַ | *ruach* | wind, breath, spirit | "Striving after wind" |
+| יִתְרוֹן | *yitron* | profit, advantage | What remains after all effort? |
+| סִימְחָה | *simcha* | joy, gladness | The carpe-diem response |
+| חֵלֶק | *chelek* | portion, share | One's allotted daily gift |
+
+## Structural outline
+
+| Section | Chapters | Content |
+|---|---|---|
+| Prologue | 1:1–11 | The refrain: *hebel*; the cycles of nature |
+| First exploration | 1:12–2:26 | Wisdom, pleasure, great works—all tested |
+| Reflections on time and toil | 3:1–6:12 | The poem of times; limits of wisdom and wealth |
+| Wisdom sayings | 7:1–12:8 | Proverbs, limits of human knowledge, "remember your Creator" |
+| Epilogue | 12:9–14 | Fear God and keep the commandments |
+
+## Intertexts and echoes
+
+| Text / thinker | Connection |
+|---|---|
+| Egyptian *Song of the Harper* | Ancient Near Eastern "enjoy life while you can" tradition |
+| Babylonian *Theodicy* | Protest against apparent divine injustice |
+| Camus, *The Myth of Sisyphus* | The Absurd; cyclical striving |
+| Tolstoy | Mid-life spiritual crisis; mirror in Ecclesiastes |
+| Omar Khayyám, *Rubáiyát* | Carpe-diem poetry |
+| Pete Seeger, "Turn! Turn! Turn!" | Ecclesiastes 3:1–8 as a folk anthem |
+
+## A formal analogy for *hebel*
+
+The preachers of Ecclesiastes are poets, not physicists, but the "vapor"
+metaphor admits a clean mathematical analogy. A mist that appears and dissipates
+can be modeled as exponential decay:
+
+$$
+V(t) = V_0\, e^{-t/\tau}, \qquad \lim_{t\to\infty} V(t) = 0
+$$
+
+The point of the analogy is not that Qoheleth wrote differential equations—only
+that "you can see it but cannot grasp it" is precisely the behavior of a
+quantity with nonzero initial presence and vanishing integral.
+
+## Reading plan
+
+| Week | Reading | Question to hold |
+|---|---|---|
+| 1 | 1:1–2:26 | Where have you sought permanent profit from temporary things? |
+| 2 | 3:1–4:16 | What season are you in, and what does it allow? |
+| 3 | 5:1–6:12 | What is the difference between enjoyment and grasping? |
+| 4 | 7:1–8:17 | How does wisdom help—and where does it hit its limit? |
+| 5 | 9:1–12:8 | What does "eat your bread with enjoyment" look like concretely? |
+| 6 | 12:9–14 | What is the epilogue's verdict? |
+
+## Discussion questions
+
+1. Is *hebel* pessimism, realism, or a pastoral strategy? Defend one.
+2. Does the "carpe diem" refrain trivialize suffering or dignify ordinary life?
+3. How does the book's view of death (the "same fate") reshape ambition?
+4. Is Qoheleth an internal critic of wisdom or a defender of it?
+
+## Revision history
+
+- v1.0.0 - 01/31/2026
+
+## Revision history
+
+- v1.0.0 - 01/31/2026
+- Quarto edition — expanded with code, equations, tables, and demos

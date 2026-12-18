@@ -1,0 +1,143 @@
+---
+title: "The Book of Genesis"
+subtitle: "Faith as an active, ongoing process"
+description: "The Book of Genesis, the inaugural scroll of the Torah and the Christian Old Testament, functions less as a static historical record and more as a foundational “myth of becoming.” Derived from the Greek génesis (origin) and the Hebrew Bereshit (”In the beginning”), it serves as the ontological bedrock for Western civilization."
+author: "Igor Kan"
+date: "2026-01-31"
+categories: ["Faithing"]
+format:
+  html:
+    toc: true
+    toc-depth: 3
+---
+
+::: {.callout-note}
+## Originally published on Substack
+This is the Quarto edition of ["The Book of Genesis"](https://faithing.substack.com/p/the-book-of-genesis), first published 2026-01-31 on [Faithing](https://faithing.substack.com). It preserves the original essay and adds expanded material—code, equations, tables, and worked examples—that did not fit the newsletter format.
+:::
+
+
+The Book of Genesis, the inaugural scroll of the Torah and the Christian Old Testament, functions less as a static historical record and more as a foundational “myth of becoming.” Derived from the Greek *génesis* (origin) and the Hebrew *Bereshit* (”In the beginning”), it serves as the ontological bedrock for Western civilization. To analyze Genesis is to engage with a text that is simultaneously a cosmological treatise, a legal precursor, and a psychological map of the human condition.
+
+## Cosmological Foundations and Near Eastern Contexts
+
+Genesis does not exist in a vacuum; it is a sophisticated polemic against the surrounding Mesopotamian mythologies. While the Babylonian *Enuma Elish* depicts creation as the result of a violent conflict between gods—specifically Marduk and the chaos-monster Tiamat—Genesis 1:1-2:3 presents a structured, liturgical process of separation and naming. In this Hebrew account, the *tehom* (the deep) is not a deity to be defeated but a substrate to be ordered by the divine *Logos*. This shift from “theomachy” (war between gods) to “monotheistic fiat” marks a radical departure in ancient thought, establishing a universe governed by order and ethical intentionality rather than the caprice of warring deities.
+
+## Literary Architecture and the Human Drama
+
+The narrative structure of Genesis is bifurcated into the Primeval History (Chapters 1–11) and the Patriarchal Narratives (Chapters 12–50). The former deals with universal archetypes: the transition from innocence to self-consciousness in Eden (Genesis 3), the introduction of fratricide and the fragility of social bonds in the story of Cain and Abel (Genesis 4:8), and the hubris of linguistic uniformity at the Tower of Babel (Genesis 11:1–9). Literature has perpetually returned to these motifs; John Milton’s *Paradise Lost* expands the sparse verses of Genesis into a cosmic epic of rebellion, while John Steinbeck’s *East of Eden* modernizes the “timshel” (thou mayest) concept of Genesis 4:7, arguing for the primacy of human agency over hereditary sin.
+
+## Artistic Evolution and Visual Exegesis
+
+In the realm of visual arts, Genesis has provided a lexicon of iconography that transcends religious boundaries. Michelangelo’s frescoes on the Sistine Chapel ceiling, particularly the *Creation of Adam*, do more than illustrate Genesis 1:27; they provide a visual theology of the “Imago Dei,” suggesting a spark of divine kinship. Similarly, the harrowing depiction of the *Sacrifice of Isaac* (the Akedah) in the works of Caravaggio and Rembrandt captures the agonizing tension of Genesis 22. These artists use light and shadow (chiaroscuro) to mirror the ethical “trembling” famously analyzed by Søren Kierkegaard in *Fear and Trembling*, where the patriarch Abraham becomes the “knight of faith” through his radical obedience.
+
+## Psychological and Multidisciplinary Perspectives
+
+From a psychoanalytic perspective, Carl Jung viewed the Garden of Eden not as a historical event but as a representation of the emergence of the ego from the “uroboric” state of unconsciousness. The “Fall” is thus reinterpreted as the necessary, albeit painful, birth of moral discernment and individuality. In the field of sociology, the transition from the nomadic wanderings of Abraham in Genesis 12 to the settled, bureaucratic tensions of Joseph’s Egypt in Genesis 41 reflects the historical shift from tribal kinship to the “Asiatic mode of production.” Joseph, as the prototypical “technocrat,” saves the world from famine through central planning, yet his success inadvertently leads to the eventual enslavement of his kin, setting the stage for the Book of Exodus.
+
+## Comparative Religion and Intertextuality
+
+The influence of other religious texts on Genesis is most evident in the Flood narrative (Genesis 6–9), which shares striking parallels with the *Epic of Gilgamesh*. In both accounts, a divine warning is given, a vessel is built, and birds are released to find dry land. However, the Genesis version introduces the concept of the “Covenant” (*berit*). Unlike the Mesopotamian gods who act out of irritation at human noise, the God of Genesis acts in response to moral “violence” (*hamas*) and concludes the catastrophe with a promise never to destroy the earth again (Genesis 9:11). This introduces a linear view of history—a progression toward a goal—contrasting with the cyclical views of time prevalent in many contemporary ancient cultures.
+
+## Conclusion and Philosophical Legacy
+
+Ultimately, Genesis remains a text of profound ambiguity and depth. It introduces the “Problem of Evil” without offering a simplistic solution, and it portrays its heroes—Abraham, Jacob, and Joseph—as deeply flawed individuals. It is this realism, combined with its cosmic scope, that allows Genesis to remain a primary source of inspiration for modern ethical discourse, environmental stewardship (interpreted through the “dominion” vs. “stewardship” debate of Genesis 1:28), and the eternal quest for human identity.
+
+## References and Selected Bibliography
+
+- **Alter, Robert.** *The Art of Biblical Narrative*. Basic Books, 2011.
+
+- **Brueggemann, Walter.** *Genesis: Interpretation: A Bible Commentary for Teaching and Preaching*. Westminster John Knox Press, 1982.
+
+- **Dalley, Stephanie.** *Myths from Mesopotamia: Creation, the Flood, Gilgamesh, and Others*. Oxford University Press, 2000.
+
+- **Jung, C.G.** *Answer to Job*. Translated by R.F.C. Hull, Princeton University Press, 2010.
+
+- **Kierkegaard, Søren.** *Fear and Trembling*. Translated by Alastair Hannay, Penguin Classics, 1985.
+
+- **Milton, John.** *Paradise Lost*. Edited by Stephen Orgel and Jonathan Goldberg, Oxford University Press, 2008.
+
+- **Sarna, Nahum M.** *Understanding Genesis: The Heritage of Biblical Israel*. Schocken Books, 1970.
+
+- **The Holy Bible.** *New Revised Standard Version (NRSV)*. Oxford University Press, 1989.
+
+::: {.callout-tip}
+## Expanded in this Quarto edition
+This companion adds a Genesis 1 vs. *Enuma Elish* comparison table, a structural
+table of the creation days, a Primeval-vs-Patriarchal map, and study questions.
+:::
+
+## Genesis 1 and *Enuma Elish*
+
+| Feature | *Enuma Elish* (Babylonian) | Genesis 1 |
+|---|---|---|
+| Origin of order | Conflict of gods; Marduk defeats Tiamat | Divine speech/command ("let there be") |
+| The deep (*tehom*) | Tiamat, a chaos deity | A substrate to be ordered, not a rival |
+| Purpose of humanity | Servitude to relieve gods' labor | Image-bearing stewardship |
+| Cosmology mode | Theomachy → cosmos | Monotheistic fiat → cosmos |
+| Rest | Gods rest after victory | God rests on the seventh day |
+
+## The seven-day architecture
+
+A widely noticed symmetry pairs the days of forming with the days of filling:
+
+| Day | Forming | Filling |
+|---|---|---|
+| 1 | Light and darkness | — |
+| 2 | Waters and sky | — |
+| 3 | Land and seas | — |
+| 4 | — | Sun, moon, and stars (for day 1) |
+| 5 | — | Fish and birds (for day 2) |
+| 6 | — | Land animals and humans (for day 3) |
+| 7 | — | Rest and blessing |
+
+The literary shape can be written as a chiasmus:
+
+$$
+\text{Form (1–3)} \;\to\; \text{Fill (4–6)} \;\to\; \text{Rest (7)}
+$$
+
+## Primeval history vs. Patriarchal narratives
+
+| | Primeval History | Patriarchal Narratives |
+|---|---|---|
+| Chapters | 1–11 | 12–50 |
+| Scope | Universal archetypes | One family lineage |
+| Central themes | Creation, fall, brotherhood, dispersal | Promise, covenant, journey, testing |
+| Recurring pattern | Sin → judgment → mercy | Promise → delay/obstacle → fulfillment |
+| Key texts | Eden, Cain/Abel, Flood, Babel | Abraham, Isaac, Jacob, Joseph |
+
+## Key passages
+
+| Passage | Theme | Later echo |
+|---|---|---|
+| Gen 1:26–28 | Image of God, stewardship | Ecological ethics |
+| Gen 3 | Innocence → self-consciousness | Milton, *Paradise Lost* |
+| Gen 4:1–16 | Fratricide and human agency | Steinbeck, *East of Eden* |
+| Gen 6–9 | Flood and covenant | *Epic of Gilgamesh* parallels |
+| Gen 22 | The *Akedah* (binding of Isaac) | Kierkegaard, *Fear and Trembling* |
+| Gen 37–50 | Joseph as technocrat | Exodus foreshadowing |
+
+## Study questions
+
+1. What difference does the *tehom* shift make to the view of nature?
+2. Is the *Akedah* a model of faith, a crisis of ethics, or both?
+3. How does Genesis present human agency (Gen 4:7) alongside divine plan?
+4. In what sense is Genesis "a myth of becoming" rather than a chronicle?
+
+## Checklist for close reading
+
+- [ ] I tracked who speaks and who acts in each scene.
+- [ ] I noted repeated words and structural symmetries.
+- [ ] I compared a theme with at least one ancient Near Eastern parallel.
+- [ ] I checked a later literary or artistic reception of the passage.
+- [ ] I separated the text's claim from later interpretive traditions.
+
+## Revision history
+
+- v1.0.0 - 01/31/2026
+
+## Revision history
+
+- v1.0.0 - 01/31/2026
+- Quarto edition — expanded with code, equations, tables, and demos

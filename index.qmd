@@ -1,0 +1,35 @@
+---
+title: "Faithing"
+subtitle: "Faith as an active, ongoing process"
+page-layout: full
+listing:
+  contents: "posts/*/index.qmd"
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: [date, title]
+  filter-ui: true
+  fields: [date, title, categories]
+---
+
+::: {.hero-banner}
+# Faithing
+### Faith as an active, ongoing process
+:::
+
+::: {.callout-note}
+## About this archive
+This site mirrors the Substack publication [Faithing](https://faithing.substack.com) and publishes each post in Quarto format, preserving the original essay and adding expanded material—code, equations, tables, and worked examples—that did not fit the newsletter format.
+:::
+
+## About
+
+A publication about "faithing"—faith as an active, ongoing process. It explores how belief, doubt, and spiritual practice are lived and renewed, treating spirituality as a dynamic journey.
+
+## What you will find
+
+- Biblical study
+- Hermeneutics & exegesis
+- Spiritual practice
+- Belief & doubt
+- Text & tradition

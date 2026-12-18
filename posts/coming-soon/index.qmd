@@ -1,0 +1,38 @@
+---
+title: "Coming soon"
+subtitle: "Faith as an active, ongoing process"
+description: "A publication about \"faithing\"—faith as an active, ongoing process. It explores how belief, doubt, and spiritual practice are lived and renewed, treating spirituality as a dynamic journey."
+author: "Igor Kan"
+date: "2025-08-07"
+categories: ["Faithing"]
+format:
+  html:
+    toc: true
+    toc-depth: 3
+---
+
+::: {.callout-note}
+## Coming soon
+
+**Faithing** is preparing its first issues. This page will be updated as posts are published on the [Substack publication](https://faithing.substack.com).
+:::
+
+## About Faithing
+
+A publication about "faithing"—faith as an active, ongoing process. It explores how belief, doubt, and spiritual practice are lived and renewed, treating spirituality as a dynamic journey.
+
+## Planned themes
+
+- Biblical study
+- Hermeneutics & exegesis
+- Spiritual practice
+- Belief & doubt
+- Text & tradition
+
+## Original post
+
+The original Substack placeholder reads: *"Coming soon"*.
+
+## Revision history
+
+- v1.0.0 - 2025-08-07
